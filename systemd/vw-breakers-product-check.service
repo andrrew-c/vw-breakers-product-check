@@ -1,0 +1,12 @@
+[Unit]
+Description=Check the VWBreakers Audi TT badge stock message
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/vw-breakers-product-check/check_stock.py
+Environment=PYTHONUNBUFFERED=1
+UMask=0077
+NoNewPrivileges=true
+TimeoutStartSec=5min
