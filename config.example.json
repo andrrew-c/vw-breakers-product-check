@@ -1,0 +1,6 @@
+{
+  "from": "sender@example.com",
+  "recipients": [
+    "recipient@example.com"
+  ]
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Check VWBreakers stock hourly
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=5min
+Unit=vw-breakers-product-check.service
+
+[Install]
+WantedBy=timers.target
